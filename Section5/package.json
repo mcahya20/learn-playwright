@@ -1,0 +1,36 @@
+{
+  "name": "playwright-core-concepts-app",
+  "version": "1.0.0",
+  "description": "A practice application for learning Playwright core concepts like browser contexts, test isolation, and fixtures",
+  "main": "server.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:ui": "playwright test --ui",
+    "test:headed": "playwright test --headed",
+    "test:debug": "playwright test --debug",
+    "test:chromium": "playwright test --project=chromium",
+    "test:firefox": "playwright test --project=firefox",
+    "test:webkit": "playwright test --project=webkit",
+    "test:single": "playwright test --workers=1",
+    "test:smoke": "playwright test -g \"@smoke\"",
+    "report": "playwright show-report"
+  },
+  "keywords": [
+    "playwright",
+    "testing",
+    "browser-contexts",
+    "test-isolation"
+  ],
+  "author": "Playwright Course",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "open": "^8.4.0"
+  },
+  "devDependencies": {
+    "copyfiles": "^2.4.1"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
